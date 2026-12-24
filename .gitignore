@@ -1,0 +1,7 @@
+__pycache__/
+room/data/
+room/frame/
+room/trial/
+*.wav
+*.mp4
+*.npy
